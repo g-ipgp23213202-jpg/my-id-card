@@ -90,11 +90,11 @@
           { label: 'Country',     sentence: 'I am from '          + getValue('country') },
           { label: 'Nationality', sentence: 'I am '               + getValue('nationality') },
           { label: 'Food',        sentence: 'The famous food is '  + getValue('food') },
-          { label: 'Place',       sentence: getValue('place')      + ' is a popular place.' },
-          { label: 'Fun fact',    sentence: getValue('funfact')    + ' is a sunny place.' },
+          { label: 'Place',       sentence: getValue('place')      + ' is a popular place in my country.' },
+          { label: 'Fun fact',    sentence: getValue('funfact')    + ' My country .' },
         ].filter(f => {
           // Only include if the user actually typed something (not just the prefix alone)
-          const prefixes = ['My name is ', 'I am from ', 'I am ', 'The famous food is ', ' is a popular place.', ' is a sunny place.'];
+          const prefixes = ['My name is ', 'I am from ', 'I am ', 'The famous food is ', ' is a popular place in my country.', ' My country .'];
           return f.sentence.trim().length > 0 &&
                  !prefixes.some(p => f.sentence.trim() === p.trim());
         });
